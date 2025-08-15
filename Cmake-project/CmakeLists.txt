@@ -1,0 +1,12 @@
+# Essentials always minimum required version
+cmake_minimum_required(4.1.0)
+
+# Set project name
+project(cmake-project VERSION 1.0)
+
+# C++ Standard whose features are requested to build this target
+set(CMAKE_CXX_STANDARD 23)
+
+# Referencing my source directories
+add_executable(cmake-project src/main.cpp)
+
