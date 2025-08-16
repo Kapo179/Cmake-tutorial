@@ -1,0 +1,4 @@
+C:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build/CMakeFiles/calculator_lib.dir
+C:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build/CMakeFiles/cmake-project.dir
+C:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build/CMakeFiles/ZERO_CHECK.dir

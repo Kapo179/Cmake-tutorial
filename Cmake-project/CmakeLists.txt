@@ -1,12 +1,27 @@
-# Essentials always minimum required version
-cmake_minimum_required(4.1.0)
+cmake_minimum_required(VERSION 3.31)
 
 # Set project name
 project(cmake-project VERSION 1.0)
 
 # C++ Standard whose features are requested to build this target
-set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-# Referencing my source directories
+# Add compiler warnings
+if(MSVC)
+    add_compile_options(/W4)
+else()
+    add_compile_options(-Wall Wextra -Wpedantic)
+endif()
+
+# Create a library from our calculator code
+add_library(calculator_lib src/calculator.cpp)
+
+# Add include directory for the library
+target_include_directories(calculator_lib PUBLIC include/)
+
+# Setup the main executable
 add_executable(cmake-project src/main.cpp)
 
+# Link the library to the executable
+target_link_libraries(cmake-project PRIVATE calculator_lib)

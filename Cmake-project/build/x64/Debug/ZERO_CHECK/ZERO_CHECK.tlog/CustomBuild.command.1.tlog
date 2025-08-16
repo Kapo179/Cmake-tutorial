@@ -1,0 +1,10 @@
+^C:\USERS\KAPO\DOCUMENTS\CMAKE-TUTORIAL\CMAKE-PROJECT\BUILD\CMAKEFILES\21DDEF124F910FE4B2EE320F88C6C970\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project -BC:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Kapo/Documents/Cmake-tutorial/Cmake-project/build/cmake-project.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

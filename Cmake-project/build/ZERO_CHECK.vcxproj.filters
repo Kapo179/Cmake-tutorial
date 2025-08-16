@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Kapo\Documents\Cmake-tutorial\Cmake-project\build\CMakeFiles\21ddef124f910fe4b2ee320f88c6c970\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6F2BE7B5-3D43-310A-9679-906C5995DB47}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
